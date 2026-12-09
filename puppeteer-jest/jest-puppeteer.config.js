@@ -26,8 +26,10 @@ const caps_edge = {
 	}
 };
 
-export const connect = {
-	browserWSEndpoint: `wss://cdp.lambdatest.com/puppeteer?capabilities=${encodeURIComponent(
-		JSON.stringify(caps_chrome)
-	)}`
+export default {
+	connect: {
+		browserWSEndpoint: `wss://cdp.lambdatest.com/puppeteer?capabilities=${encodeURIComponent(
+			JSON.stringify(caps_chrome)
+		)}`
+	}
 };

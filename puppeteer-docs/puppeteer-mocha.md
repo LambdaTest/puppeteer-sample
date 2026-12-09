@@ -10,9 +10,10 @@ This guide will cover the basics of getting started with Puppeteer testing with 
 
 1. Clone the LambdaTest-Puppeteer repository on your system.
 
-2. Install the npm dependencies.
+2. Go to the `puppeteer-mocha` folder and install the npm dependencies.
 
 ```
+cd puppeteer-sample/puppeteer-mocha
 npm install
 ```
 
@@ -41,8 +42,8 @@ export LT_ACCESS_KEY="YOUR_LAMBDATEST_ACCESS_KEY"
 1. To run the Puppeteer Mocha tests on LambdaTest, you need make some tweaks to the `google.spec.js` file.
 
 ```js
-const puppeteer = require('puppeteer');
-const expect = require('chai').expect;
+import puppeteer from 'puppeteer';
+import { expect } from 'chai';
 const caps_chrome = {
 	browserName    : 'Chrome',
 	browserVersion : 'latest',

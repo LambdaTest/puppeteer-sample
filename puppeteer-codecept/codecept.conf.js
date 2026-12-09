@@ -13,7 +13,7 @@ const caps_chrome = {
     name: 'Puppeteer-Codecept test on Chrome',
     resolution: '1366x768',
     user: process.env.LT_USERNAME,
-    accessKey: process.env.LT_USER_KEY,
+    accessKey: process.env.LT_ACCESS_KEY,
     network: true
   }
 };
@@ -27,7 +27,7 @@ const caps_edge = {
     name: 'Puppeteer-Codecept test on Edge',
     resolution: '1366x768',
     user: process.env.LT_USERNAME,
-    accessKey: process.env.LT_USER_KEY,
+    accessKey: process.env.LT_ACCESS_KEY,
     network: true
   }
 };
@@ -40,7 +40,9 @@ export const config = {
       chrome: {
         browserWSEndpoint: `wss://cdp.lambdatest.com/puppeteer?capabilities=${encodeURIComponent(JSON.stringify(caps_chrome))}`,
         "ignoreHTTPSErrors": true
-      }
+      },
+      // CodeceptJS 4.2 looks up the page body in the background after each navigation; on a remote browser the next step can run before it is found
+      waitForAction: 1000
     }
   },
   include: {
@@ -52,12 +54,6 @@ export const config = {
   plugins: {
     pauseOnFail: {},
     retryFailedStep: {
-      enabled: true
-    },
-    tryTo: {
-      enabled: true
-    },
-    screenshotOnFail: {
       enabled: true
     }
   }
