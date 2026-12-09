@@ -17,7 +17,7 @@ With TestMu AI (Formerly LambdaTest), you can perform End-to-End (E2E) testing b
 
 ### Prerequisites
 
-- Node.js 20 or newer, and npm
+- Node.js 22.12 or newer, and npm
 - A TestMu AI (Formerly LambdaTest) account with your username and access key
 
 ### Setup
