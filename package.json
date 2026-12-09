@@ -2,7 +2,7 @@
   "type": "module",
   "devDependencies": {
     "chai": "^6.0.1",
-    "puppeteer": "^24.29.0"
+    "puppeteer": "^26.0.0"
 
   },
   "scripts": {
