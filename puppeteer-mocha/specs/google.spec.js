@@ -1,5 +1,5 @@
-const puppeteer = require('puppeteer');
-const expect = require('chai').expect;
+import puppeteer from 'puppeteer';
+import { expect } from 'chai';
 const caps_chrome = {
 	browserName    : 'Chrome',
 	browserVersion : 'latest',

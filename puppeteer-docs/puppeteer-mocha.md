@@ -42,8 +42,8 @@ export LT_ACCESS_KEY="YOUR_LAMBDATEST_ACCESS_KEY"
 1. To run the Puppeteer Mocha tests on LambdaTest, you need make some tweaks to the `google.spec.js` file.
 
 ```js
-const puppeteer = require('puppeteer');
-const expect = require('chai').expect;
+import puppeteer from 'puppeteer';
+import { expect } from 'chai';
 const caps_chrome = {
 	browserName    : 'Chrome',
 	browserVersion : 'latest',
