@@ -1,6 +1,6 @@
 # Puppeteer Testing With Jest
 
-Jest is a Facebook-maintained framework for developing frontend and backend unit tests in JavaScript and executing end-to-end testing using Playwright. It provides you with the flexibility to target a single test, delivering structured output, or an entire suite for common assertions.
+Jest is a Facebook-maintained framework for developing frontend and backend unit tests in JavaScript and executing end-to-end testing using Puppeteer. It provides you with the flexibility to target a single test, delivering structured output, or an entire suite for common assertions.
 
 LambdaTest allows you to run Puppeteer tests with Jest on a browser farm of 40+ real browsers and operating system combinations. 
 
@@ -10,9 +10,10 @@ This guide will cover the basics of getting started with Puppeteer testing with 
 
 1. Clone the LambdaTest-Puppeteer repository on your system.
 
-2. Install the npm dependencies.
+2. Go to the `puppeteer-jest` folder and install the npm dependencies.
 
 ```
+cd puppeteer-sample/puppeteer-jest
 npm install
 ```
 

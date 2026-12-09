@@ -17,7 +17,7 @@ With TestMu AI (Formerly LambdaTest), you can perform End-to-End (E2E) testing b
 
 ### Prerequisites
 
-- Node.js and npm (latest stable)
+- Node.js 20 or newer, and npm
 - A TestMu AI (Formerly LambdaTest) account with your username and access key
 
 ### Setup
@@ -54,6 +54,16 @@ node navigation.js
 ```
 
 View results on your TestMu AI dashboard.
+
+### Run with a test runner
+
+Jest, Mocha and CodeceptJS samples each live in their own folder. From the repo root:
+
+```bash
+cd puppeteer-jest        # or puppeteer-mocha, puppeteer-codecept
+npm install
+npm test
+```
 
 ### Local testing with TestMu AI Tunnel
 

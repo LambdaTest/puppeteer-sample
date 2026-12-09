@@ -10,9 +10,10 @@ This guide will cover the basics of getting started with Puppeteer testing with 
 
 1. Clone the LambdaTest-Puppeteer repository on your system.
 
-2. Install the npm dependencies.
+2. Go to the `puppeteer-mocha` folder and install the npm dependencies.
 
 ```
+cd puppeteer-sample/puppeteer-mocha
 npm install
 ```
 
