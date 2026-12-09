@@ -1,4 +1,4 @@
-import { setHeadlessWhen } from '@codeceptjs/configure';
+const { setHeadlessWhen } = require('@codeceptjs/configure');
 
 // turn on headless mode when running with HEADLESS=true environment variable
 // export HEADLESS=true && npx codeceptjs run
@@ -13,7 +13,7 @@ const caps_chrome = {
     name: 'Puppeteer-Codecept test on Chrome',
     resolution: '1366x768',
     user: process.env.LT_USERNAME,
-    accessKey: process.env.LT_USER_KEY,
+    accessKey: process.env.LT_ACCESS_KEY,
     network: true
   }
 };
@@ -27,12 +27,12 @@ const caps_edge = {
     name: 'Puppeteer-Codecept test on Edge',
     resolution: '1366x768',
     user: process.env.LT_USERNAME,
-    accessKey: process.env.LT_USER_KEY,
+    accessKey: process.env.LT_ACCESS_KEY,
     network: true
   }
 };
 
-export const config = {
+exports.config = {
   tests: './specs/*.spec.js',
   output: './output',
   helpers: {

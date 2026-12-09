@@ -9,7 +9,7 @@ const caps_chrome = {
 		name       : 'Puppeteer-mocha test on Chrome',
 		resolution : '1366x768',
 		user       : process.env.LT_USERNAME,
-		accessKey  : process.env.LT_USER_KEY,
+		accessKey  : process.env.LT_ACCESS_KEY,
 		network    : true
 	}
 };
@@ -22,7 +22,7 @@ const caps_edge = {
 		name       : 'Puppeteer-mocha test on Edge',
 		resolution : '1366x768',
 		user       : process.env.LT_USERNAME,
-		accessKey  : process.env.LT_USER_KEY,
+		accessKey  : process.env.LT_ACCESS_KEY,
 		network    : true
 	}
 };
